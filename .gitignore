@@ -1,0 +1,3 @@
+__pycache__/
+.venv/
+timer_service/data/timers.sqlite3*

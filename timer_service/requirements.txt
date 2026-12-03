@@ -1,0 +1,6 @@
+fastapi
+pydantic>=2,<3
+uvicorn
+
+# Used by the FastAPI test client.
+httpx2
